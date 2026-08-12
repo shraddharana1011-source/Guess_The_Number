@@ -1,0 +1,9 @@
+Java 
+Hibernate/Jdbc
+Servlet 
+Spring core
+Spring boot
+JPA (annotation)
+Rest API 
+Docker 
+microservice
